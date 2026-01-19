@@ -1,0 +1,2 @@
+StudentID,firstName,lastName,phoneNumber,email,grade,cgpa,createdAt,createdBy,modifiedAt,modifiedBy
+1,Dhanush, A, 9972926833, dhanush@gmail.com,A,9.9
